@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Websites</title>
+    <!--front awsome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!--swiper css link-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--header or navbar -->
+  <header>
+    <nav class="navbar section-content">
+        <a href="#" class="nav-logo">
+            <h2 class="logo-text">☕ Coffee</h2>
+        </a>
+        <ul class="nav-menu">
+            <li class="menu-close-item">
+         <button title="close" type="button" id="menu-close-button" class="fas fa-times"></button>
+         </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Home</a>
+            </li>
+              <li class="nav-item">
+                <a href="#about" class="nav-link">About</a>
+            </li>  
+              <li class="nav-item">
+                <a href="#menu" class="nav-link">Menu</a>
+            </li>
+            <li class="nav-item">
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+            </li>
+              <li class="nav-item">
+                <a href="#gallery" class="nav-link">Gallery</a>
+            </li>  
+            <li class="nav-item">
+                <a href="#contact" class="nav-link">Contact</a>
+            </li>  
+        </ul>
+         <button title="open" id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+  </header>
+  
+  <main> 
+     <!--main section-->
+    <section class="hero-section">
+        <div class="section-content">
+            <div class="hero-details">
+                <h2 class="tittle">Best Coffee</h2>
+                <h3 class="subtitle">Make your day great with our special coffee!</h3>
+                <p class="description">Welcome to our coffee paradise, where every bean tells a story and every cup sparks joy.</p>
+                <div class="buttons">
+                    <a href="#" class="button order-now">Order Now</a>
+                    <a href="#" class="button contect-us">Contect Us</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="imgg/coffee-hero-section.png" alt="hero" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!--about section-->
+    <section class="about-section" id="about">
+        <div class="section-about">
+            <div class="about-image-wrapper">
+                <img src="imgg/about-image.jpg" alt="about" class="about-image">
+            </div>
+            <div class="about-details">
+                <h2 class="section-title">About Us</h2>
+                <p class="text">At Coffee House in Berndorf, Germany, we pride ourselves on being a go-to destination for coffrr lovers and conversation seekers alike. We're dedicated to providing an exceptional coffee ecperience in a cozy and inviting atmosphere, where guests can relex, unwind, and enjoy their time in comfort.</p>
+                <div class="social-link-list">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div> 
+    </section>
+
+    <!--menu section-->
+    <section class="menu-section" id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="section-content">
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <img src="imgg/hot-beverages.png" alt="Hot Beverages" class="menu-image">
+                    <h3 class="name">Hot Beverages</h3>
+                    <p class="text">Wide range of steaming hot coffee to make you fresh and light.</p>
+                </li> 
+                <li class="menu-item">
+                    <img src="imgg/cold-beverages.png" alt="Cold Beverages" class="menu-image">
+                    <h3 class="name">Cold Beverages</h3>
+                    <p class="text">Creamy and frothy cold coffee make you cool.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="imgg/refreshment.png" alt="Refreshment" class="menu-image">
+                    <h3 class="name">Refreshment</h3>
+                    <p class="text">Fruit and icy refreshing drink to make feel refresh.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="imgg/special-combo.png" alt="Special combos" class="menu-image">
+                    <h3 class="name">Special combos</h3>
+                    <p class="text">Your favorite eating and drinking combination.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="imgg/desserts.png" alt="Desserts" class="menu-image">
+                    <h3 class="name">Desserts</h3>
+                    <p class="text">Satiate your palate and take you on a culinary treat.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="imgg/burger-frenchfries.png" alt="Burger & frenchfries" class="menu-image">
+                    <h3 class="name">Burger & French Fries</h3>
+                    <p class="text">Quick bites to satisfy your small size hunger.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!--testimonials secton-->
+    <section class="testimonials-section" id="testimonials">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="section-content">
+          <div class="slider-container swiper">
+            <div class="slider-warpper">
+               <ul class="testimonials-list swiper-wrapper">
+                <li class="testimoial swiper-slide">
+                    <img src="imgg/user-1.jpg" alt="User" class="user-image">
+                    <h3 class="name">Sara John</h3>
+                    <i class="feedback">"Loverd the Freanch roast. Perfectly balanced and rich. Will order again!"</i>
+                </li>
+                <li class="testimoial swiper-slide">
+                    <img src="imgg/user-2.jpg" alt="User" class="user-image">
+                    <h3 class="name">James Willium</h3>
+                    <i class="feedback">"Great espressoblend! Smooth and bold flavor. Fast shipping too!"</i>
+                </li>
+                <li class="testimoial swiper-slide">
+                    <img src="imgg/user-3.jpg" alt="User" class="user-image">
+                    <h3 class="name">Michel Brown</h3>
+                    <i class="feedback">"Fantastic mocha flavor. Frash and aromatic. Quick shipping!"</i>
+                </li>
+                <li class="testimoial swiper-slide">
+                    <img src="imgg/user-4.jpg" alt="User" class="user-image">
+                    <h3 class="name">Mia Marris</h3>
+                    <i class="feedback">"Excellem=nt quality! Freasg beans and quick deloivery. Highly recommend."</i>
+                </li>
+                <li class="testimoial swiper-slide">
+                    <img src="imgg/user-5.jpg" alt="User" class="user-image">
+                    <h3 class="name">Anthony Thompson</h3>
+                    <i class="feedback">"Best decaf I've tried! Smooth and flavorful. Arrived properly."</i>
+                </li>
+               </ul> 
+
+               <div class="swiper-pagination"></div>
+              <div class="swiper-slide-button 
+              swiper-button-prev"></div>
+              <div class="swiper-slide-button 
+              swiper-button-next"></div>
+
+            </div>
+          </div>  
+        </div>
+    </section>
+     
+    <!--gallery section-->
+    <section class="gallery-section" id="gallery">
+        <h2 class="section-title">Gallery</h2>
+        <div class="section-content">
+            <ul class="gallery-list">
+                <li class="gallery-item">
+                    <img src="imgg/gallery-1.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                <li class="gallery-item">
+                    <img src="imgg/gallery-2.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                <li class="gallery-item">
+                    <img src="imgg/gallery-3.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                <li class="gallery-item">
+                    <img src="imgg/gallery-4.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                <li class="gallery-item">
+                    <img src="imgg/gallery-5.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                <li class="gallery-item">
+                    <img src="imgg/gallery-6.jpg" alt="Gallery" class="gallery-image">
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!--contect section-->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-content">
+            <ul class="contact-info-list">
+                <li class="contact-info">
+                    <i class="fa-solid fa-location-crosshairs"></i>
+                    <p>123 Campsite Avenue, Wilderness, CA98765</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-envelope"></i>
+                    <p>info@coffeeshopewebsite.com</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>(123) 456-78909</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                </li>
+                 <li class="contact-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Saturday: 10:00 AM - 3:00 PM</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Sunday: Closed</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-solid fa-globe"></i>
+                    <p>www.codingindiaweb.com</p>
+                </li>
+            </ul>
+
+            <form action="#" class="contact-form">
+                <input type="text" placeholder="Your name" class="form-input" required>
+                <input type="email" placeholder="Your email" class="form-input" required>
+                <textarea placeholder="Your message" class="form-input" required></textarea>
+                <button type="submit" class="submit-button">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!--footer-->
+    <footer class="footer-section">
+        <div class="section-content">
+            <p class="copyright-text">© 2026 Coffee Shop</p>
+
+            <div class="social-link-list">
+                 <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <p class="policy-text">
+                <a href="" class="policy-link">Privacy Policy</a>
+                <span class="saprator">●</span>
+                 <a href="" class="policy-link">Refund Policy</a>
+            </p>
+        </div>
+    </footer>
+  </main>
+
+  <!--linking swiper script-->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <!--linking swiper string -->
+  <script src="script.js"></script>
+</body>
+</html>
